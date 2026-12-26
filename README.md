@@ -81,3 +81,6 @@ See [PROJECT_MEMORY.md](./PROJECT_MEMORY.md) for full product context, ICP, and 
 
 
 <!-- activity-sync: 2026-12-19 -->
+
+
+<!-- activity-sync: 2026-12-26 -->
